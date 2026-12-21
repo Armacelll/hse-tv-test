@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HSE Dashboard Browser Test</title><style>
+:root{--green:#95c11f;--deep:#274c0d;--pale:#d7ef9d;--ink:#102008;--line:#80ad1a}*{box-sizing:border-box}body{margin:0;background:linear-gradient(140deg,#b8dc59 0%,#d9edaa 50%,#a9d13e 100%);color:var(--ink);font-family:Arial,'Segoe UI',sans-serif}header{height:104px;background:var(--green);display:flex;align-items:center;justify-content:space-between;padding:12px 28px;border-bottom:4px solid var(--deep)}.brand{display:flex;align-items:center;gap:22px}.brand img{height:75px;width:220px;object-fit:contain;background:#fff;padding:5px;border-radius:8px}.brand strong{font-size:clamp(23px,2.4vw,38px);line-height:1.1}.clock{text-align:right;font-weight:800;font-size:35px}.clock small{display:block;font-size:16px;font-weight:600}main{padding:14px 24px}.top{display:grid;grid-template-columns:1fr .8fr 1.25fr;gap:12px;margin-bottom:12px}.box,.panel{background:#e6f5c3;border:2px solid var(--line);border-radius:13px;padding:15px}.box label{color:#183509;font-size:16px;font-weight:800;display:block}.box .big{font-size:clamp(23px,2.3vw,37px);font-weight:900;margin:5px 0}.box small{font-size:12px;color:#505d45}.content{display:grid;grid-template-columns:.9fr 1.1fr;gap:14px}.panel h2{color:#183509;font-size:19px;margin:0 0 12px}.hero{text-align:center;background:#b8df66;border:2px solid var(--green);border-radius:14px;padding:24px 10px}.hero span{font-size:23px;font-weight:800}.hero strong{display:block;font-size:clamp(74px,9vw,138px);color:var(--deep);line-height:1.15}.hero small{font-size:15px}.totals{display:grid;grid-template-columns:1fr 1fr;gap:10px}.total{background:#c7e989;border:2px solid var(--green);border-radius:12px;text-align:center;padding:14px}.total span{font-size:16px;font-weight:800}.total strong{display:block;font-size:clamp(43px,5vw,78px)}.shift{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;border-bottom:1px solid var(--line);padding:11px 6px}.shift strong{font-size:clamp(22px,2vw,31px)}.shift div{text-align:center}.shift small{display:block;font-size:13px;color:#566348}.shift b{font-size:clamp(25px,2.5vw,39px)}.subtotals{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.subtotals div{background:#d5edaa;padding:10px;border-radius:8px}.subtotals b{font-size:27px;float:right}.note{font-size:13px;color:#47543c;margin-top:10px}.bottom{display:flex;justify-content:space-between;gap:14px;align-items:center;margin:12px 24px 0;padding:10px 16px;border-top:3px solid var(--green);background:#a7d23c;font-size:16px;font-weight:700}button{background:var(--deep);color:#fff;border:0;border-radius:7px;padding:9px 15px;font-weight:700;cursor:pointer}dialog{background:#e6f5c3;border:2px solid var(--green);border-radius:12px;max-width:640px;width:90%}dialog::backdrop{background:#0009}.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 15px}dialog label{display:block;font-size:14px}dialog input{width:100%;padding:8px;margin-top:4px;border:1px solid #a0b77a;border-radius:5px}.actions{display:flex;justify-content:flex-end;gap:12px;margin-top:18px}@media(max-width:950px){header{height:auto}.top,.content{grid-template-columns:1fr}.brand img{height:55px;width:140px}.clock{font-size:23px}}@media(min-width:951px) and (max-height:800px){header{height:85px}.brand img{height:58px}.hero{padding:8px}.box{padding:10px}.shift{padding:6px}}
+
+/* Premium Armacell digital signage layout */
+:root{--green:#95c11f;--deep:#234c15;--pale:#f3f7ec;--ink:#17231b;--line:#dce7cc}
+body{background:linear-gradient(135deg,#f6f8f3,#eaf1e2);color:#17231b;min-height:100vh}
+header{background:linear-gradient(110deg,#93bf1b,#a5d137);border-bottom:5px solid #4b7e16;box-shadow:0 8px 25px #284d171f}
+.brand strong{letter-spacing:.4px}.clock{color:#183b13}
+main{padding:18px 28px}.top{gap:18px;margin-bottom:18px}.content{gap:18px}
+.box,.panel{background:#fff;border:1px solid #dce8cd;box-shadow:0 10px 25px #243e1715;border-radius:20px}
+.box{border-top:5px solid #95c11f;padding:18px 22px}.box label{color:#41632b;font-size:15px;letter-spacing:1px}
+.box .big{color:#17231b;font-weight:900}.box small,.note{color:#5b6956}
+.panel{padding:22px 26px}.panel h2{font-size:20px;letter-spacing:.8px;color:#31551e;border-bottom:1px solid #e4edd9;padding-bottom:12px}
+.hero{background:linear-gradient(135deg,#163d25,#276a35);border:0;box-shadow:inset 0 0 0 2px #579e52,0 12px 28px #1c5a3330;padding:19px 12px 14px;color:#fff}
+.hero span,.hero small{color:#e6f8df}.hero strong{color:#b9ec63;text-shadow:0 4px 22px #0005}
+.total{background:#f0f8e6;border:1px solid #cee4b2;box-shadow:0 5px 14px #385a1710}
+.total:first-child{background:linear-gradient(140deg,#d8efb9,#f0f8e6)}
+.total:nth-child(2){background:linear-gradient(140deg,#e8f3ff,#f7fbff);border-color:#c2ddf2}
+.total strong{color:#225e25}.total:nth-child(2) strong{color:#1e6597}
+.shift{border-bottom:1px solid #e2ead8}.shift strong{color:#253a1f}.shift b{color:#24672b}.shift div:last-child b{color:#1e6597}
+.subtotals div{background:#f3f8ed;border:1px solid #e2edda}
+.bottom{background:#e6f2d2;border-top:3px solid #95c11f;border-radius:12px;margin-bottom:12px;box-shadow:0 5px 14px #304e1712}
+button{background:#285d24}.progress-wrap{margin-top:13px;background:#ffffff1d;border:1px solid #ffffff40;border-radius:11px;padding:10px 13px;text-align:left}
+.progress-label{display:flex;justify-content:space-between;font-size:14px;font-weight:700;color:#f3ffe9;margin-bottom:7px}
+.progress-track{height:13px;background:#0a2518;border-radius:20px;overflow:hidden}.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#9bd52c,#d6fa88);border-radius:20px;transition:width .8s ease}
+.shift-highlight{background:#edf8df;border-radius:8px;border-left:5px solid #85b61b;padding-left:9px}
+@media(min-width:1100px) and (max-height:820px){main{padding:12px 22px}.top{margin-bottom:10px;gap:12px}.box{padding:10px 16px}.panel{padding:14px 19px}.hero{padding:9px}.hero strong{font-size:clamp(65px,8vw,106px)}.shift{padding:7px}.bottom{margin-top:8px}}
+
+/* LED DISPLAY THEME: high contrast, large luminous numerals, 16:9 signage */
+:root{--green:#a5db30;--deep:#0a2d18;--pale:#11291c;--ink:#eef9ed;--line:#2e6b3b}
+body{background:radial-gradient(ellipse at 50% -20%,#163e2b 0%,#07140f 60%,#030b08 100%);color:#f1faee;min-height:100vh}
+header{background:linear-gradient(90deg,#0b2617,#16482b 60%,#0b2617);border-bottom:4px solid #a4d934;box-shadow:0 0 35px #82c42d35}
+.brand strong,.clock{color:#f2fff0;text-shadow:0 0 12px #8de65b70}
+.box,.panel{background:linear-gradient(155deg,#10291d,#081a12);border:1px solid #356f41;box-shadow:inset 0 0 0 1px #8ad73d12,0 0 22px #58a72c15;border-radius:16px}
+.box{border-top:4px solid #9bd434}.box label,.panel h2{color:#b6eb72;border-color:#2b5e36}
+.box .big{color:#f4fff1;text-shadow:0 0 13px #8ce64e70}.box small,.note{color:#b8cbb7}
+.hero{background:radial-gradient(ellipse,#143e25,#06190e);border:2px solid #9cd83d;box-shadow:inset 0 0 25px #8dd92e26,0 0 24px #8dd92e40}
+.hero span,.hero small{color:#dbffc0}.hero strong{color:#b9ff59;text-shadow:0 0 12px #a2ff59a0,0 0 38px #7ce92c75;font-family:'Arial Narrow','Segoe UI',Arial,sans-serif;letter-spacing:4px}
+.total,.total:first-child,.total:nth-child(2){background:#0b2417;border:1px solid #397744;box-shadow:inset 0 0 20px #55b23814}
+.total span{color:#c7e9ba}.total strong{color:#b6ff66;text-shadow:0 0 15px #8bff5190}.total:nth-child(2) strong{color:#79d9ff;text-shadow:0 0 14px #3bbfff90}
+.shift{border-color:#285535}.shift strong{color:#e6ffe1}.shift small{color:#a9c2a5}.shift b{color:#b6ff66;text-shadow:0 0 12px #80d84670}.shift div:last-child b{color:#79d9ff;text-shadow:0 0 12px #3bbfff80}
+.subtotals div{background:#0b2417;border:1px solid #2b6039;color:#f2fff0}
+.bottom{background:#10321e;border:1px solid #4c8e38;border-top:3px solid #a5df34;color:#e9ffe0;box-shadow:0 0 25px #66c02e22}
+button{background:#a1d83b;color:#0c210f}dialog{background:#0e2519;color:#e9ffe5;border:2px solid #7cba36}dialog input{background:#071b11;color:#fff;border-color:#4e8b49}
+.progress-wrap{background:#0a2414;border-color:#3e7a35}.progress-label{color:#e3ffd3}.progress-track{background:#020c06}.progress-fill{background:linear-gradient(90deg,#3d8c27,#b5ff53);box-shadow:0 0 13px #a5f944}
+@media(min-width:1100px){.hero strong{font-size:clamp(92px,10vw,170px)}.total strong{font-size:clamp(55px,5.2vw,88px)}}
+
+.top:has(#specialBox[hidden]){grid-template-columns:1.25fr 1fr}
+#specialBox[hidden]{display:none!important}
+@supports not (selector(:has(*))){.top.no-special{grid-template-columns:1.25fr 1fr}}
+
+/* Light Armacell corporate visual system for 55-inch TVs */
+:root{--green:#96C115;--deep:#2d480b;--pale:#f4f8eb;--ink:#172117;--line:#d6e3b8}
+body{background:#f4f6f0;color:#172117}
+header{background:#96C115;border-bottom:5px solid #66850d;box-shadow:0 4px 18px #203d1425}
+.brand strong,.clock{color:#142009;text-shadow:none}.clock small{color:#1e320a}
+.box,.panel{background:#fff;border:2px solid #d2dfb8;box-shadow:0 6px 16px #223a1214}
+.box{border-top:6px solid #96C115}.box label,.panel h2{color:#2c490c;border-color:#d6e5bd}
+.box .big{color:#172117;text-shadow:none}.box small,.note{color:#40513a}
+.hero{background:linear-gradient(135deg,#182b1c,#24462b);border:3px solid #96C115;box-shadow:0 8px 22px #213c1b22}
+.hero span,.hero small{color:#f4f9ed}.hero strong{color:#b9f563;text-shadow:0 0 12px #8dcc4540}
+.total,.total:first-child{background:#e6f1c8;border:2px solid #96C115;box-shadow:none}.total:nth-child(2){background:#e5f3fb;border:2px solid #9ccfe5}
+.total span{color:#192b0d}.total strong{color:#2e4d12;text-shadow:none}.total:nth-child(2) strong{color:#075d87;text-shadow:none}
+.shift{border-color:#d6e3c3}.shift strong{color:#172b11}.shift small{color:#43553a}.shift b{color:#356214;text-shadow:none}.shift div:last-child b{color:#096d9d;text-shadow:none}
+.subtotals div{background:#f0f6e3;border:1px solid #d6e5bd;color:#233b14}
+.bottom{background:#96C115;border:2px solid #779d1b;border-top:4px solid #5a7e0a;color:#17250a;box-shadow:0 5px 14px #38520d1a}
+button{background:#24451b;color:#fff}.progress-wrap{background:#112b18;border-color:#527a2d}.progress-label{color:#f0f8e7}.progress-track{background:#081d0e}.progress-fill{background:linear-gradient(90deg,#7bac25,#b6ec53);box-shadow:none}
+dialog{background:#f8faf3;color:#182315;border:2px solid #96C115}dialog input{background:#fff;color:#172117;border-color:#a5c874}
+.shift-hours{display:block;font-size:clamp(13px,.92vw,17px);font-weight:700;color:#45653c;margin-top:4px}
+.data-warning{display:block;color:#9a4b09;font-weight:700;font-size:14px;margin-top:6px}
+@media(max-width:950px){.shift-hours{font-size:13px}}
+
+/* Recognition extension: retain original layout, palette, and core dashboard. */
+.recognition{margin-top:12px;padding:13px 18px!important;min-height:0!important}
+.recognition h2{margin:0 0 9px;font-size:clamp(16px,1.4vw,22px)}
+.rec-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.rec-item{background:#0b2417;border:1px solid #397744;border-radius:10px;padding:10px 12px;min-width:0}
+.rec-item strong{display:block;color:#b6eb72;font-size:clamp(13px,1.1vw,17px);margin-bottom:5px}
+.rec-item span{display:block;color:#dcebd8;font-size:clamp(12px,.9vw,14px);line-height:1.25}
+.rec-note{font-size:11px;color:#b8cbb7;margin:8px 0 0}
+@media(min-width:1100px){main{padding-top:10px!important}.top{margin-bottom:10px!important}.content{gap:12px!important}.panel{padding:14px!important}.hero{padding:12px!important}.recognition{margin-top:10px}}
+@media(max-width:720px){.rec-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:450px){.rec-grid{grid-template-columns:1fr}}
+#specialBox .big{font-size:clamp(21px,2vw,32px);line-height:1.2;overflow-wrap:break-word}
+body{min-height:100vh}.brand strong{font-size:clamp(22px,2.4vw,38px)}.brand .logo{background:white;border-radius:8px;padding:17px 25px;font-weight:900;font-size:23px;letter-spacing:1px;color:#35640a}.hero{padding:16px 10px}.hero strong{font-size:clamp(60px,7vw,105px)}.progress-track{height:17px;background:#1b3613;border-radius:10px;overflow:hidden}.progress-fill{height:100%;width:25%;background:#95c11f}.progress-wrap{margin-top:14px;padding:10px;background:#294d1a;color:white;border-radius:9px}.progress-label{display:flex;justify-content:space-between}.note{font-size:14px}.shift-hours{display:block;font-size:13px}.subtotals{margin-top:12px}.subtotals>div{background:#dff1b8;padding:10px;border-radius:8px}.banner{margin:12px 24px;padding:12px;background:#95c11f;border-radius:9px;font-size:15px;font-weight:bold}.demo{color:#713f12;font-weight:bold}.total:nth-child(2){background:#dceef7}.clock{font-variant-numeric:tabular-nums}@media(max-width:900px){.content,.top{grid-template-columns:1fr}header{height:auto;gap:10px}.brand .logo{display:none}}</style></head><body><header><div class="brand"><div class="logo">HSE TEST</div><strong>DIGITAL HSE DASHBOARD<br><span class="demo" style="font-size:15px">DEMO DATA ONLY</span></strong></div><div class="clock"><span id="clock">--:--:--</span><small id="today">Loading date</small></div></header><main><div class="top"><div class="box"><label>BURSA WEATHER</label><div class="big">Weather test</div><small>Not connected to a live weather feed</small></div><div class="box"><label>OUTDOOR TEMPERATURE</label><div class="big">-- °C</div><small>Not an indoor sensor reading</small></div><div class="box"><label>TODAY'S OBSERVANCE</label><div class="big">World Meditation Day</div><small>21 December • demonstration label</small></div></div><div class="content"><section class="panel"><h2>OCCUPATIONAL SAFETY PERFORMANCE</h2><div class="hero"><span>ACCIDENT-FREE WORKDAYS</span><strong>100</strong><small>Demonstration value, not a real safety record</small><div class="progress-wrap"><div class="progress-label"><span>4,000-DAY TARGET</span><span>2.5%</span></div><div class="progress-track"><div class="progress-fill"></div></div></div></div><p class="note">Last workplace accident: <b>TEST DATA ONLY</b>.</p><p class="note demo">This public page contains no actual factory attendance or safety figures.</p></section><section class="panel"><h2>FACTORY STAFFING &amp; SHIFTS</h2><div class="totals"><div class="total"><span>CURRENTLY ON SITE</span><strong>25</strong></div><div class="total"><span>UPCOMING SHIFTS</span><strong>15</strong></div></div><div class="shift"><strong>Shift 1<span class="shift-hours">23:30 - 07:30</span></strong><div><small>On site</small><b>0</b></div><div><small>Upcoming</small><b>7</b></div></div><div class="shift"><strong>Shift 2<span class="shift-hours">07:30 - 15:30</span></strong><div><small>On site</small><b>25</b></div><div><small>Upcoming</small><b>0</b></div></div><div class="shift"><strong>Shift 3<span class="shift-hours">15:30 - 23:30</span></strong><div><small>On site</small><b>0</b></div><div><small>Upcoming</small><b>8</b></div></div><div class="subtotals"><div>Visitors / Guests <b>0</b></div><div>Contractors <b>0</b></div></div><p class="note">Sample values only. Not linked to real attendance data.</p></section></div></main><div class="banner">HSE REMINDER: Always wear your personal protective equipment. | <span id="status">Testing browser JavaScript...</span> | PUBLIC TEST PAGE</div><script>function tick(){try{let d=new Date();document.getElementById('clock').textContent=d.toLocaleTimeString('en-GB',{timeZone:'Europe/Istanbul',hour12:false});document.getElementById('today').textContent=d.toLocaleDateString('en-GB',{timeZone:'Europe/Istanbul',weekday:'long',day:'numeric',month:'long',year:'numeric'});document.getElementById('status').textContent='JavaScript working';}catch(e){document.getElementById('status').textContent='Browser date support limited';}}tick();setInterval(tick,1000);</script></body></html>
